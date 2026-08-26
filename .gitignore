@@ -1,0 +1,24 @@
+# Проект STM32CubeIDE
+Debug/
+Release/
+.settings/
+.project
+.cproject
+*.launch
+
+# Файлы компиляции
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+
+# Временные файлы
+*.tmp
+*.swp
+*.swo
+
+# PDF можно включить, но лучше сгенерировать отдельно
+# Docs/report.pdf

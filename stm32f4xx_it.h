@@ -1,0 +1,34 @@
+#ifndef __STM32F4xx_IT_H
+#define __STM32F4xx_IT_H
+
+#ifdef __cplusplus
+ extern "C" {
+#endif
+
+#include "main.h"
+
+void NMI_Handler(void);
+void HardFault_Handler(void);
+void MemManage_Handler(void);
+void BusFault_Handler(void);
+void UsageFault_Handler(void);
+void SVC_Handler(void);
+void DebugMon_Handler(void);
+void PendSV_Handler(void);
+void SysTick_Handler(void);
+
+/* Периферийные обработчики (генерируются CubeMX при необходимости) */
+void DMA2_Stream0_IRQHandler(void);  /* SPI1 RX DMA */
+void DMA2_Stream3_IRQHandler(void);  /* SPI1 TX DMA */
+void EXTI0_IRQHandler(void);         /* Slave Ready GPIO */
+void SPI1_IRQHandler(void);          /* SPI1 global interrupt (если нужен) */
+
+/* USER CODE BEGIN EFP */
+
+/* USER CODE END EFP */
+
+#ifdef __cplusplus
+}
+#endif
+
+#endif /* __STM32F4xx_IT_H */
